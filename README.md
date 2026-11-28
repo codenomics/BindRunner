@@ -10,16 +10,18 @@ BindRunner was made for one person's setup, so each device needs a little settin
 
 ## Download
 
-**Latest version: v1.10** (Nov 20, 2026)
+**Latest version: v1.11** (Nov 28, 2026)
 
-- [BindRunner_v1.10_no-install.zip](https://github.com/codenomics/BindRunner/releases/download/v1.10/BindRunner_v1.10_no-install.zip) - 140 KB
-- [BindRunner_v1.10_Setup.exe](https://github.com/codenomics/BindRunner/releases/download/v1.10/BindRunner_v1.10_Setup.exe) - 208 KB
-- [BindRunner_v1.10_source.zip](https://github.com/codenomics/BindRunner/releases/download/v1.10/BindRunner_v1.10_source.zip) - 127 KB
+- [BindRunner_v1.11_no-install.zip](https://github.com/codenomics/BindRunner/releases/download/v1.11/BindRunner_v1.11_no-install.zip) - 152 KB
+- [BindRunner_v1.11_Setup.exe](https://github.com/codenomics/BindRunner/releases/download/v1.11/BindRunner_v1.11_Setup.exe) - 219 KB
+- [BindRunner_v1.11_source.zip](https://github.com/codenomics/BindRunner/releases/download/v1.11/BindRunner_v1.11_source.zip) - 137 KB
 
-What's new in v1.10:
+What's new in v1.11:
 
-- Naga: the 2-button plate's buttons now work whichever side plate is picked in the app, so you can swap to the 2-button plate without changing the app
-- Naga: each profile remembers its own side plate, so it switches with the game (for example Star Citizen) and back to Default when the game closes
+- Star Citizen: sit / stand switching can now use the game's live data instead of Game.log (Profile menu > Star Citizen: sit / stand switching)
+- Star Citizen: with live data, manning a turret (or a remote turret) switches to a "Turret" keymap; without one, turrets use Flight
+- Star Citizen: live data switches as soon as you sit down or get up; Game.log stays available as a backup
+- Star Citizen: a menu item turns the game's live data on or off
 
 Older versions are on the [Releases page](https://github.com/codenomics/BindRunner/releases).
 
@@ -148,6 +150,11 @@ GOOD TO KNOW
   up (Profile menu -> "Star Citizen: sit / stand switching").
   Playing the PTU or Hotfix? Pick Live, PTU or Hotfix in that same menu, or
   leave it on Automatic to follow whichever game is running.
+  For quicker switching and turrets, pick "Use live game data" in that
+  menu, then "Turn on live game data in the game" and fully restart the
+  RSI Launcher. Manning a turret then switches to a keymap named
+  "Turret" (make one in the Star Citizen profile; until then turrets use
+  Flight). "Use Game.log" is the backup.
 - Updates: shortly after it starts, BindRunner quietly checks GitHub for a
   newer version. If there is one, the tray menu item "Check for updates"
   changes to "Update available" and you get one small tray note - it never
